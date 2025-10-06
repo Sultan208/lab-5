@@ -1,0 +1,23 @@
+
+lst1 = [1, 2, 3, 4, 5]
+print("Исходный список:", lst1)
+print("Обратный порядок:", lst1[::-1]) 
+
+
+
+def list_sort(lst):
+    return sorted(lst, key=abs, reverse=True)
+
+lst2 = [3, -7, 2, -9, 5, -1]
+print("\nСписок:", lst2)
+print("Сортировка по убыванию абсолютного значения:", list_sort(lst2))
+
+
+
+def change(lst):
+    lst[0], lst[-1] = lst[-1], lst[0]
+    return lst
+
+lst3 = [10, 20, 30, 40]
+print("\nСписок до замены:", [10, 20, 30, 40])
+print("Список после замены:", change(lst3))
